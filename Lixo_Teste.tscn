@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b7be4bss6wpuu"]
+
+[ext_resource type="Script" uid="uid://5gpp3p3vbhbt" path="res://lixo_teste.gd" id="1_urb10"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_2eguw"]
+radius = 0.06
+height = 0.12
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2eguw"]
+radius = 0.06
+
+[node name="Lixo_Teste" type="RigidBody3D" unique_id=1764904357 groups=["Lixo"]]
+mass = 0.2
+linear_damp = 1.0
+angular_damp = 2.0
+script = ExtResource("1_urb10")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=927039053]
+mesh = SubResource("SphereMesh_2eguw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1172632860]
+shape = SubResource("SphereShape3D_2eguw")
+
+[node name="Ponto_Flutuacao" type="Node3D" parent="." unique_id=1819323024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03, 0)

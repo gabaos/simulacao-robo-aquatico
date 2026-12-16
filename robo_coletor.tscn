@@ -1,0 +1,674 @@
+[gd_scene format=3 uid="uid://eij30bnusws6"]
+
+[ext_resource type="Script" uid="uid://dyxkcvef8udv" path="res://flutuacao.gd" id="1_sl1f8"]
+[ext_resource type="Script" uid="uid://bjv0qfmanog73" path="res://coletor.gd" id="2_td25x"]
+[ext_resource type="Script" uid="uid://6jnc1h5i2m88" path="res://pivo_camera.gd" id="3_gpp5c"]
+[ext_resource type="PackedScene" uid="uid://b7be4bss6wpuu" path="res://Lixo_Teste.tscn" id="3_men7r"]
+[ext_resource type="Script" uid="uid://d4fx55uskymoq" path="res://gerador_lixo.gd" id="4_gpp5c"]
+[ext_resource type="Script" uid="uid://dyvtexyatuvox" path="res://SistemaEnergia.gd" id="4_vvbbs"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gpp5c"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_phl00"]
+material = SubResource("StandardMaterial3D_gpp5c")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.37
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vvbbs"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vvbbs"]
+material = SubResource("StandardMaterial3D_vvbbs")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.175
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kkqax"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_63e1l"]
+material = SubResource("StandardMaterial3D_kkqax")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.358
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yqc63"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_men7r"]
+material = SubResource("StandardMaterial3D_yqc63")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.358
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ou1gs"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_gpp5c"]
+material = SubResource("StandardMaterial3D_ou1gs")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.358
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_men7r"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_x85mw"]
+material = SubResource("StandardMaterial3D_men7r")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.175
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hw8sw"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_td25x"]
+material = SubResource("StandardMaterial3D_hw8sw")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.358
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ieth"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2eguw"]
+material = SubResource("StandardMaterial3D_5ieth")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.36
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ghl7h"]
+albedo_color = Color(0.56078434, 0.7019608, 0.8862745, 1)
+metallic = 0.45
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ghl7h"]
+material = SubResource("StandardMaterial3D_ghl7h")
+top_radius = 0.003
+bottom_radius = 0.003
+height = 0.37
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tsurh"]
+size = Vector3(0.46, 0.2, 0.46)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2eguw"]
+size = Vector3(0.12, 0.2, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lp5te"]
+size = Vector3(0.12, 0.2, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tsurh"]
+size = Vector3(0.4, 0.005, 0.6)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hw8sw"]
+top_radius = 0.035
+bottom_radius = 0.03
+height = 0.085
+
+[sub_resource type="BoxMesh" id="BoxMesh_hw8sw"]
+size = Vector3(0.025, 0.08, 0.04)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_j1iw6"]
+top_radius = 0.02
+bottom_radius = 0.02
+height = 0.12
+
+[sub_resource type="BoxMesh" id="BoxMesh_ghl7h"]
+size = Vector3(0.05, 0.03, 0.003)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x85mw"]
+size = Vector3(0.05, 0.03, 0.003)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2eguw"]
+size = Vector3(0.6, 0.2, 0.9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cxxup"]
+size = Vector3(0.44, 0.025, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dp6wc"]
+size = Vector3(0.025, 0.2, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h6bed"]
+size = Vector3(0.44, 0.2, 0.025)
+
+[sub_resource type="BoxMesh" id="BoxMesh_j1iw6"]
+size = Vector3(0.5, 0.025, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mfeaj"]
+albedo_color = Color(0, 0.188714, 0.3794584, 1)
+metallic = 0.3
+roughness = 0.25
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_mfeaj"]
+top_radius = 0.01
+bottom_radius = 0.01
+height = 0.06
+
+[sub_resource type="BoxMesh" id="BoxMesh_phl00"]
+size = Vector3(0.52, 0.025, 0.01)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vvbbs"]
+size = Vector3(0.01, 0.025, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_urb10"]
+transparency = 1
+albedo_color = Color(0, 0.3254902, 0.42352942, 0.7176471)
+roughness = 0.15
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2eguw"]
+size = Vector2(30, 30)
+
+[node name="RoboColetor" type="Node3D" unique_id=1265810013]
+
+[node name="CorpoFisico" type="RigidBody3D" parent="." unique_id=1469066765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mass = 5.0
+linear_damp = 1.0
+angular_damp = 2.0
+script = ExtResource("1_sl1f8")
+
+[node name="Encaixe_Cesta" type="Node3D" parent="CorpoFisico" unique_id=312077535]
+
+[node name="Cesta_Coletora" type="Node3D" parent="CorpoFisico/Encaixe_Cesta" unique_id=927848480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -0.2)
+
+[node name="Rede_Visual" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora" unique_id=1951682565]
+
+[node name="Rede_Traseira" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual" unique_id=1579098672]
+
+[node name="Fio_Horizontal_Traseiro" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=1503710172]
+transform = Transform3D(-4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 0, 0, 0, 1, 0, 0.04, 0.18)
+mesh = SubResource("CylinderMesh_phl00")
+
+[node name="Fio_Horizontal_Traseiro2" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=1916905684]
+transform = Transform3D(-4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 0, 0, 0, 1, 0, 0.08, 0.18)
+mesh = SubResource("CylinderMesh_phl00")
+
+[node name="Fio_Horizontal_Traseiro3" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=839113398]
+transform = Transform3D(-4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 0, 0, 0, 1, 0, 0.11999999, 0.18)
+mesh = SubResource("CylinderMesh_phl00")
+
+[node name="Fio_Horizontal_Traseiro4" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=17155660]
+transform = Transform3D(-4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 0, 0, 0, 1, 0, 0.16, 0.18)
+mesh = SubResource("CylinderMesh_phl00")
+
+[node name="Fio_Vertical_Traseiro" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=1165934192]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, -0.16, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_vvbbs")
+
+[node name="Fio_Vertical_Traseiro2" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=2037498809]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, -0.1, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_vvbbs")
+
+[node name="Fio_Vertical_Traseiro3" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=1875333799]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, -0.04, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_vvbbs")
+
+[node name="Fio_Vertical_Traseiro4" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=1982007332]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0.02, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_vvbbs")
+
+[node name="Fio_Vertical_Traseiro5" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=808802161]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0.08, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_vvbbs")
+
+[node name="Fio_Vertical_Traseiro6" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Traseira" unique_id=2112777673]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0.14, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_vvbbs")
+
+[node name="Rede_Direita" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual" unique_id=2027358250]
+
+[node name="Fio_Horizontal6" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=1485202465]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.185, 0.08, 0)
+mesh = SubResource("CylinderMesh_63e1l")
+
+[node name="Fio_Horizontal7" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=299139096]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.185, 0.11999999, 0)
+mesh = SubResource("CylinderMesh_men7r")
+
+[node name="Fio_Horizontal8" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=1454390257]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.185, 0.16, 0)
+mesh = SubResource("CylinderMesh_gpp5c")
+
+[node name="Fio_Vertical8" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=1225186500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, -0.18)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical9" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=634631448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, -0.12)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical10" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=1135231472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, -0.06)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical11" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=2064889364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, 0)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical12" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=963505806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, 0.06)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical13" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=1219261753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, 0.12)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical14" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=1817047474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Horizontal5" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Direita" unique_id=524368369]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.185, 0.04, 0)
+mesh = SubResource("CylinderMesh_td25x")
+
+[node name="Rede_Esquerda" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual" unique_id=2040121952]
+
+[node name="Fio_Horizontal" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=1708648878]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.185, 0.04, 0)
+mesh = SubResource("CylinderMesh_td25x")
+
+[node name="Fio_Horizontal2" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=2142995359]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.185, 0.08, 0)
+mesh = SubResource("CylinderMesh_63e1l")
+
+[node name="Fio_Horizontal3" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=908132787]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.185, 0.11999999, 0)
+mesh = SubResource("CylinderMesh_men7r")
+
+[node name="Fio_Horizontal4" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=1241600301]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.185, 0.16, 0)
+mesh = SubResource("CylinderMesh_gpp5c")
+
+[node name="Fio_Vertical" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=573410516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, -0.18)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical2" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=390347008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, -0.12)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical3" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=1620790096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, -0.06)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical4" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=139025326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, 0)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical5" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=315958814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, 0.06)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical6" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=1924651740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, 0.12)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Fio_Vertical7" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Esquerda" unique_id=1422546603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.185, 0.103, 0.18)
+mesh = SubResource("CylinderMesh_x85mw")
+
+[node name="Rede_Superior" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual" unique_id=1988183490]
+
+[node name="Fio_Superior" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1582411006]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.18, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior2" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=45718908]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.12, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior3" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=571810615]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.06, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior4" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=749134801]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior5" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=817294956]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.06, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior6" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1522310992]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.12, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior7" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=36842907]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.18, 0.19, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Superior8" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1886914748]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, -0.18)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Superior9" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1652322940]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, -0.12)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Superior10" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=168532103]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, -0.06)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Superior11" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=982383451]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, 0)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Superior12" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1769181731]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, 0.06)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Superior13" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1314617137]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, 0.12)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Superior14" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Superior" unique_id=1326398416]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.19, 0.18)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Rede_Inferior" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual" unique_id=787326073]
+
+[node name="Fio_Inferior" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=768014388]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.18, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior2" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=969365982]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.12, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior3" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=493263965]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.06, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior4" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=34786288]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior5" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=1929899778]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.06, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior6" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=868247571]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.12, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior7" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=1213951314]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.18, 0.017, 0)
+mesh = SubResource("CylinderMesh_2eguw")
+
+[node name="Fio_Inferior8" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=659374760]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, -0.17999999)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Inferior9" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=1838239496]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, -0.11999999)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Inferior10" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=802698100]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, -0.059999987)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Inferior11" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=52720895]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, 0)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Inferior12" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=1972773768]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, 0.060000002)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Inferior13" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=1301824972]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, 0.12)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Fio_Inferior14" type="MeshInstance3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Rede_Visual/Rede_Inferior" unique_id=1894674069]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 0, 0.017, 0.18)
+mesh = SubResource("CylinderMesh_ghl7h")
+
+[node name="Area3D" type="Area3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora" unique_id=1442708207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.15)
+script = ExtResource("2_td25x")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora/Area3D" unique_id=1044149070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.01)
+shape = SubResource("BoxShape3D_tsurh")
+
+[node name="Lixos_Armazenados" type="Node3D" parent="CorpoFisico/Encaixe_Cesta/Cesta_Coletora" unique_id=96228505]
+
+[node name="Flutuador_Esquerdo" type="MeshInstance3D" parent="CorpoFisico" unique_id=1154723403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0, 0)
+mesh = SubResource("BoxMesh_2eguw")
+
+[node name="Flutuador_Direito" type="MeshInstance3D" parent="CorpoFisico" unique_id=534615379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0, 0)
+mesh = SubResource("BoxMesh_lp5te")
+
+[node name="Plataforma_Central" type="MeshInstance3D" parent="CorpoFisico" unique_id=314276229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+mesh = SubResource("BoxMesh_tsurh")
+
+[node name="Propulsor_Esquerdo" type="Node3D" parent="CorpoFisico" unique_id=1306575680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.035, 0.4)
+
+[node name="Carcaça" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo" unique_id=932530435]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.22, -0.025)
+mesh = SubResource("CylinderMesh_hw8sw")
+
+[node name="Suporte_Fixação" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo" unique_id=1597475812]
+transform = Transform3D(1, 0, 0, 0, -0.9862856, -0.16504754, 0, 0.16504754, -0.9862856, 0, -0.17, -0.04)
+mesh = SubResource("BoxMesh_hw8sw")
+
+[node name="Bocal" type="CSGCombiner3D" parent="CorpoFisico/Propulsor_Esquerdo" unique_id=1356990096]
+
+[node name="Cilindro_Externo" type="CSGCylinder3D" parent="CorpoFisico/Propulsor_Esquerdo/Bocal" unique_id=791180410]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.22, 0.045000017)
+radius = 0.07
+height = 0.06
+sides = 32
+
+[node name="Cilindro_Interna" type="CSGCylinder3D" parent="CorpoFisico/Propulsor_Esquerdo/Bocal" unique_id=1437969647]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.22, 0.045000017)
+operation = 2
+radius = 0.06
+height = 0.065
+sides = 32
+
+[node name="Helice" type="Node3D" parent="CorpoFisico/Propulsor_Esquerdo" unique_id=434530504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.22, 0)
+
+[node name="Parte_Central" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice" unique_id=1511839779]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.01)
+mesh = SubResource("CylinderMesh_j1iw6")
+
+[node name="Pivo_Pa_1" type="Node3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice" unique_id=1816029728]
+
+[node name="Pa_1" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice/Pivo_Pa_1" unique_id=1390216821]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, -0.34202012, 0, 0.34202012, 0.9396926, 0.03, 0, 0.045)
+mesh = SubResource("BoxMesh_ghl7h")
+
+[node name="Pivo_Pa_2" type="Node3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice" unique_id=1170273626]
+
+[node name="Pa_2" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice/Pivo_Pa_2" unique_id=718885887]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.2150535e-08, -0.9396926, 0.34202012, 2.990035e-08, 0.34202012, 0.9396926, -0.03, 0, 0.045)
+mesh = SubResource("BoxMesh_x85mw")
+
+[node name="Pivo_Pa_3" type="Node3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice" unique_id=1345427555]
+
+[node name="Pa_3" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice/Pivo_Pa_3" unique_id=190383398]
+transform = Transform3D(-4.1075268e-08, -0.9396926, 0.34202012, 1, -4.371139e-08, 0, 1.4950174e-08, 0.34202012, 0.9396926, 0, 0.03, 0.045)
+mesh = SubResource("BoxMesh_x85mw")
+
+[node name="Pivo_Pa_4" type="Node3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice" unique_id=1766446848]
+
+[node name="Pa_4" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Esquerdo/Helice/Pivo_Pa_4" unique_id=961372162]
+transform = Transform3D(1.1205723e-08, 0.9396926, -0.34202012, -1, 1.1924881e-08, 0, 4.078549e-09, 0.34202012, 0.9396926, 0, -0.03, 0.045)
+mesh = SubResource("BoxMesh_x85mw")
+
+[node name="Propulsor_Direito" type="Node3D" parent="CorpoFisico" unique_id=342979615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.035, 0.4)
+
+[node name="Carcaça" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito" unique_id=1414262928]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.22, -0.025)
+mesh = SubResource("CylinderMesh_hw8sw")
+
+[node name="Suporte_Fixação" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito" unique_id=138602576]
+transform = Transform3D(1, 0, 0, 0, -0.9862856, -0.16504754, 0, 0.16504754, -0.9862856, 0, -0.17, -0.04)
+mesh = SubResource("BoxMesh_hw8sw")
+
+[node name="Bocal" type="CSGCombiner3D" parent="CorpoFisico/Propulsor_Direito" unique_id=1028696453]
+
+[node name="Cilindro_Externo" type="CSGCylinder3D" parent="CorpoFisico/Propulsor_Direito/Bocal" unique_id=2102032269]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.22, 0.045000017)
+radius = 0.07
+height = 0.06
+sides = 32
+
+[node name="Cilindro_Interna" type="CSGCylinder3D" parent="CorpoFisico/Propulsor_Direito/Bocal" unique_id=1408250916]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.22, 0.045000017)
+operation = 2
+radius = 0.06
+height = 0.065
+sides = 32
+
+[node name="Helice" type="Node3D" parent="CorpoFisico/Propulsor_Direito" unique_id=501004657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.22, 0)
+
+[node name="Parte_Central" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito/Helice" unique_id=613436700]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.01)
+mesh = SubResource("CylinderMesh_j1iw6")
+
+[node name="Pivo_Pa_1" type="Node3D" parent="CorpoFisico/Propulsor_Direito/Helice" unique_id=299193781]
+
+[node name="Pa_1" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito/Helice/Pivo_Pa_1" unique_id=427136438]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, -0.34202012, 0, 0.34202012, 0.9396926, 0.03, 0, 0.045)
+mesh = SubResource("BoxMesh_ghl7h")
+
+[node name="Pivo_Pa_2" type="Node3D" parent="CorpoFisico/Propulsor_Direito/Helice" unique_id=168324481]
+
+[node name="Pa_2" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito/Helice/Pivo_Pa_2" unique_id=1708917644]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.2150535e-08, -0.9396926, 0.34202012, 2.990035e-08, 0.34202012, 0.9396926, -0.03, 0, 0.045)
+mesh = SubResource("BoxMesh_x85mw")
+
+[node name="Pivo_Pa_3" type="Node3D" parent="CorpoFisico/Propulsor_Direito/Helice" unique_id=1669075669]
+
+[node name="Pa_3" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito/Helice/Pivo_Pa_3" unique_id=1412023726]
+transform = Transform3D(-4.1075268e-08, -0.9396926, 0.34202012, 1, -4.371139e-08, 0, 1.4950174e-08, 0.34202012, 0.9396926, 0, 0.03, 0.045)
+mesh = SubResource("BoxMesh_x85mw")
+
+[node name="Pivo_Pa_4" type="Node3D" parent="CorpoFisico/Propulsor_Direito/Helice" unique_id=14683946]
+
+[node name="Pa_4" type="MeshInstance3D" parent="CorpoFisico/Propulsor_Direito/Helice/Pivo_Pa_4" unique_id=588980061]
+transform = Transform3D(1.1205723e-08, 0.9396926, -0.34202012, -1, 1.1924881e-08, 0, 4.078549e-09, 0.34202012, 0.9396926, 0, -0.03, 0.045)
+mesh = SubResource("BoxMesh_x85mw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CorpoFisico" unique_id=1932244885]
+shape = SubResource("BoxShape3D_2eguw")
+
+[node name="Ponto_Flutuacao_Esquerdo" type="Node3D" parent="CorpoFisico" unique_id=1575404784]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, -0.1, 0)
+
+[node name="Ponto_Flutuacao_Direito" type="Node3D" parent="CorpoFisico" unique_id=1793695623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.1, 0)
+
+[node name="Pivo_Camera" type="Node3D" parent="CorpoFisico" unique_id=1542196296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+visible = false
+script = ExtResource("3_gpp5c")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CorpoFisico/Pivo_Camera" unique_id=1503397352]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, 0.25881904, 0, -0.25881904, 0.9659258, 0, 0, 0)
+spring_length = 5.0
+
+[node name="Camera3D" type="Camera3D" parent="CorpoFisico/Pivo_Camera/SpringArm3D" unique_id=883139751]
+current = true
+
+[node name="Fundo_Cesta" type="MeshInstance3D" parent="CorpoFisico" unique_id=81804203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -0.2)
+mesh = SubResource("BoxMesh_cxxup")
+
+[node name="Lateral_Esquerda" type="MeshInstance3D" parent="CorpoFisico" unique_id=1299924244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.207, 0, -0.2)
+mesh = SubResource("BoxMesh_dp6wc")
+
+[node name="Lateral_Direita" type="MeshInstance3D" parent="CorpoFisico" unique_id=1624545608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207, 0, -0.2)
+mesh = SubResource("BoxMesh_dp6wc")
+
+[node name="Parede_Traseira" type="MeshInstance3D" parent="CorpoFisico" unique_id=82573990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.904189e-05, 0, -0.00194107)
+mesh = SubResource("BoxMesh_h6bed")
+
+[node name="Painel_Solar" type="Node3D" parent="CorpoFisico" unique_id=91657047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+
+[node name="Superficie_Painel" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=930533493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+mesh = SubResource("BoxMesh_j1iw6")
+surface_material_override/0 = SubResource("StandardMaterial3D_mfeaj")
+
+[node name="Suporte_01" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=536574170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, -0.22, -0.28)
+mesh = SubResource("CylinderMesh_mfeaj")
+
+[node name="Suporte_02" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=1391967088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.22, -0.28)
+mesh = SubResource("CylinderMesh_mfeaj")
+
+[node name="Suporte_03" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=863246152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.22, 0.28)
+mesh = SubResource("CylinderMesh_mfeaj")
+
+[node name="Suporte_04" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=1618193954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, -0.22, 0.28)
+mesh = SubResource("CylinderMesh_mfeaj")
+
+[node name="Moldura_frontal" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=1572138529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0.355)
+mesh = SubResource("BoxMesh_phl00")
+
+[node name="Moldura_Traseira" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=1507943628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, -0.355)
+mesh = SubResource("BoxMesh_phl00")
+
+[node name="Moldura_Direita" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=898803171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.255, -0.2, 0)
+mesh = SubResource("BoxMesh_vvbbs")
+
+[node name="Moldura_Esquerda" type="MeshInstance3D" parent="CorpoFisico/Painel_Solar" unique_id=2022307540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.255, -0.2, 0)
+mesh = SubResource("BoxMesh_vvbbs")
+
+[node name="Sistema_Energia" type="Node" parent="CorpoFisico" unique_id=1531230307]
+script = ExtResource("4_vvbbs")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1088444831]
+transform = Transform3D(0.9693249, -0.19937536, -0.14373158, 0.21130915, 0.37734085, 0.90164423, -0.12552984, -0.904358, 0.4078957, -1.1920929e-07, 1.1920929e-07, 0)
+shadow_enabled = true
+
+[node name="Agua" type="MeshInstance3D" parent="." unique_id=52914721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.002096057, 0.0043975115, -0.0017864406)
+material_override = SubResource("StandardMaterial3D_urb10")
+mesh = SubResource("PlaneMesh_2eguw")
+
+[node name="Lixo_Teste" parent="." unique_id=1764904357 instance=ExtResource("3_men7r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -1)
+
+[node name="Gerador_Lixo" type="Node3D" parent="." unique_id=887377940]
+script = ExtResource("4_gpp5c")
